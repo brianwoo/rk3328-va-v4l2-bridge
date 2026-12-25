@@ -31,4 +31,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: libva-v4l2-arm64-deb
-          path: ../*.deb
+          path: "*.deb"
